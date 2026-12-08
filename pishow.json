@@ -138,5 +138,26 @@
     "language_name": "Tamil",
     "logo_url": "https://s3.ap-south-1.amazonaws.com/media.playboxtv.in/content/liveTv/pishow-10007.png",
     "stream_url": "https://cdn-6.pishow.tv/live/10007/master.m3u8"
+  },
+  {
+    "id": "23",
+    "name": "Mega TV",
+    "language_name": "Tamil",
+    "logo_url": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Mega_TV.png",
+    "stream_url": "https://sflex.fun/SFlex-StarShare/28141.m3u8"
+  },
+  {
+    "id": "24",
+    "name": "Mega 24",
+    "language_name": "Tamil",
+    "logo_url": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Mega_24.png",
+    "stream_url": "https://sflex.fun/SFlex-StarShare/26163.m3u8"
+  },
+  {
+    "id": "25",
+    "name": "Mega Musiq",
+    "language_name": "Tamil",
+    "logo_url": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Mega_musiq.png",
+    "stream_url": "https://sflex.fun/SFlex-StarShare/26164.m3u8"
   }
 ]
