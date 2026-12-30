@@ -1,1410 +1,2529 @@
 [
-  {
-    "language": "Tamil",
-    "channel_id": "141112",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src612/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Isaiaruvi.png",
-    "channel_name": "Isai Aruvi",
-    "channel_genre": "Tamil",
-    "license_key": "6f7816cb7362b4285b9bcf1d5be9d1f4:c8ba0510d8219071ab39c70a8529b28f",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQb3gWy3NitChbm88dW+nR9BoFTmFncmEiBnNyYzYxMg=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141111",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src613/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Murasu_TV.png",
-    "channel_name": "Murasu TV",
-    "channel_genre": "Tamil",
-    "license_key": "92d8fff1913142b5af0074efd27c51ef:1d6f086ab6db69d4b5e83a13c99788e6",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQktj/8ZExQrWvAHTv0nxR7xoFTmFncmEiBnNyYzYxMw=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141109",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src624/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sirippoli.png",
-    "channel_name": "Sirippoli TV",
-    "channel_genre": "Tamil",
-    "license_key": "599a73a2880806847d14200987c03ad8:a03d8be60acfbe790cbd624395e638aa",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQWZpzoogIBoR9FCAJh8A62BoFTmFncmEiBnNyYzYyNA=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "149121",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src622/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Chithiram.png",
-    "channel_name": "Kalaignar Chithiram",
-    "channel_genre": "Tamil",
-    "license_key": "81e206c17386d459dedbd93b53e9d1b6:0228277a2f4525fbc869f7206fc98d06",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQgeIGwXOG1Fne29k7U+nRthoFTmFncmEiBnNyYzYyMg=="
-  },
-  {
-    "language": "Movies",
-    "channel_id": "143284",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd505/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemaHD.png",
-    "channel_name": "Zee Cinema HD",
-    "channel_genre": "Movies",
-    "license_key": "10a5d617c765344fe620f6d5bf5f8f60:54a0c00acaeeb60130c8afe0ead60af4",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQEKXWF8dlNE/mIPbVv1+PYBoFTmFncmEiBWhkNTA1"
-  },
-  {
-    "language": "Entertainment",
-    "channel_id": "143294",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svchd10/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTVHD.png",
-    "channel_name": "Zee TV HD",
-    "channel_genre": "Entertainment",
-    "license_key": "45e8770335f40d3b269e7ecfa0768f10:04c997e103d8da51288a19788d776675",
-    "key": "yes",
-    "pssh": "AAAARHBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACQIARIQReh3AzX0DTsmnn7PoHaPEBoFTmFncmEiB3N2Y2hkMTA="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141167",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src650/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_News.png",
-    "channel_name": "Asianet News",
-    "channel_genre": "Malayalam",
-    "license_key": "bd27a287ade0936fb3715ebb8045f8e0:f0b6e96039e88c6d7e85a87110cdf415",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQvSeih63gk2+zcV67gEX44BoFTmFncmEiBnNyYzY1MA=="
-  },
-  {
-    "language": "English",
-    "channel_id": "149142",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src696/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ET_Now.png",
-    "channel_name": "ET Now",
-    "channel_genre": "English",
-    "license_key": "808db132d55895d3f4b7f6930094e4fa:e2c7b5e63379319c5f90aff63cf58d85",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQgI2xMtVYldP0t/aTAJTk+hoFTmFncmEiBnNyYzY5Ng=="
-  },
-  {
-    "language": "News",
-    "channel_id": "141120",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc220/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/India_TV.png",
-    "channel_name": "India TV",
-    "channel_genre": "News",
-    "license_key": "a4bcb65005c9883f256c41f17a461039:833a6a8b1a00d6451490086de5a54d5d",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQpLy2UAXJiD8lbEHxekYQORoFTmFncmEiBnN2YzIyMA=="
-  },
-  {
-    "language": "Music",
-    "channel_id": "149055",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc286/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Music_India.png",
-    "channel_name": "Music India",
-    "channel_genre": "Music",
-    "license_key": "6629526da8be98f508fb4c0f0eebed4a:76c149a30cdad010c03fcca3fe9e9259",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQZilSbai+mPUI+0wPDuvtShoFTmFncmEiBnN2YzI4Ng=="
-  },
-  {
-    "language": "News",
-    "channel_id": "141089",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src719/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_India.png",
-    "channel_name": "NDTV India",
-    "channel_genre": "News",
-    "license_key": "ab4e12cc418fd8557fdf71be126241c5:e9826c9567bf07bf6dffde6091d6d83b",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQq04SzEGP2FV/33G+EmJBxRoFTmFncmEiBnNyYzcxOQ=="
-  },
-  {
-    "language": "Devotional",
-    "channel_id": "143236",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src609/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sanskar.png",
-    "channel_name": "Sanskar",
-    "channel_genre": "Devotional",
-    "license_key": "198f249f76676898798aa45753d61585:79636103f71c025c3b2415103dbe24a3",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQGY8kn3ZnaJh5iqRXU9YVhRoFTmFncmEiBnNyYzYwOQ=="
-  },
-  {
-    "language": "Entertainment",
-    "channel_id": "143243",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd517/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png",
-    "channel_name": "SET HD",
-    "channel_genre": "Entertainment",
-    "license_key": "f3f8460950e09f56e05db7d08ba8a5f9:ff3815704185bf23bee595c3639e2e46",
-    "key": "no",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQ8/hGCVDgn1bgXbfQi6il+RoFTmFncmEiBWhkNTE3"
-  },
-  {
-    "language": "Marathi",
-    "channel_id": "143295",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src688/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeYuva.png",
-    "channel_name": "Zee Yuva",
-    "channel_genre": "Marathi",
-    "license_key": "7e2d092d5469f4dcc1f945a7f7b98afa:cd02290954c8e65be956f2424afab88e",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQfi0JLVRp9NzB+UWn97mK+hoFTmFncmEiBnNyYzY4OA=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "143281",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src659/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/J_Movies.png",
-    "channel_name": "J Movies",
-    "channel_genre": "Tamil",
-    "license_key": "1923d175108b6ddb891868562abb6960:5d12e9c5c1a085713bf62d5d64a98688",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQGSPRdRCLbduJGGhWKrtpYBoFTmFncmEiBnNyYzY1OQ=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141117",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src618/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Jaya_Plus.png",
-    "channel_name": "Jaya Plus",
-    "channel_genre": "Tamil",
-    "license_key": "a1794c93f13816f54690951796851750:fafdfe0d1bc99a4a886b41ed6119730f",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQoXlMk/E4FvVGkJUXloUXUBoFTmFncmEiBnNyYzYxOA=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141051",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src604/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Jaya_TV_HD.png",
-    "channel_name": "Jaya TV HD",
-    "channel_genre": "Tamil",
-    "license_key": "cd2cba12bc8d0f50372d23921309f690:b69b44f6323c6a8182ab9ce08328d218",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQzSy6EryND1A3LSOSEwn2kBoFTmFncmEiBnNyYzYwNA=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "149120",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src620/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Jaya_Max.png",
-    "channel_name": "Jaya Max",
-    "channel_genre": "Tamil",
-    "license_key": "5c0e94f8a00e3a080ab84416e48b1770:95c01e28f18bd081324f0fdd213e4ae5",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQXma5sONfZunzBeVn6NiuvBoFTmFncmEiBnNyYzYyMA=="
-  },
-  {
-    "language": "Music",
-    "channel_id": "149057",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc282/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/9XJalwa.png",
-    "channel_name": "9X Jalwa",
-    "channel_genre": "Music",
-    "license_key": "32f04dd2816264b692cef05572a90e8a:fe43e7d7d074c65f3b79e796bde74324",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQMvBN0oFiZLaSzvBVcqkOihoFTmFncmEiBnN2YzI4Mg=="
-  },
-  {
-    "language": "Marathi",
-    "channel_id": "149056",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc283/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/9xjhakaas.png",
-    "channel_name": "9x Jhakaas",
-    "channel_genre": "Marathi",
-    "license_key": "8092fb331f7f24422918ab089752bd63:c3a4c25c632ccdb45644187cabc62c58",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQgJL7Mx9/JEIpGKsIl1K9YxoFTmFncmEiBnN2YzI4Mw=="
-  },
-  {
-    "language": "Marathi",
-    "channel_id": "149136",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc274/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_24_Taas.png",
-    "channel_name": "Zee 24 Taas",
-    "channel_genre": "Marathi",
-    "license_key": "0c1f682069b52990de87e602efac980b:83e2a8bab9dde20f79eccf02d2d3f1a5",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQDB9oIGm1KZDeh+YC76yYCxoFTmFncmEiBnN2YzI3NA=="
-  },
-  {
-    "language": "Bengali",
-    "channel_id": "141073",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc275/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/24_Ghanta_TV.png",
-    "channel_name": "Zee 24 Ghanta",
-    "channel_genre": "Bengali",
-    "license_key": "1655a1a3b152164612752395a2dac376:005fa2397a39eda820a0676ab2cb0a3a",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQFlWho7FSFkYSdSOVotrDdhoFTmFncmEiBnN2YzI3NQ=="
-  },
-  {
-    "language": "Entertainment",
-    "channel_id": "149130",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc307/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmol.png",
-    "channel_name": "Anmol TV",
-    "channel_genre": "Entertainment",
-    "license_key": "15fd03617c551ed782db8ff46928b902:d98352d5c9cf747630ae53bf9b76393d",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQFf0DYXxVHteC24/0aSi5AhoFTmFncmEiBnN2YzMwNw=="
-  },
-  {
-    "language": "Entertainment",
-    "channel_id": "143246",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src671/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyPAL.png",
-    "channel_name": "Sony Pal",
-    "channel_genre": "Entertainment",
-    "license_key": "7157e6a6c2e7523c08b42cd0d9c61ded:f47341a3950c11cad1861c43963d0390",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQcVfmpsLnUjwItCzQ2cYd7RoFTmFncmEiBnNyYzY3MQ=="
-  },
-  {
-    "language": "Movies",
-    "channel_id": "143245",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc299/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyMAX.png",
-    "channel_name": "Sony Max HD",
-    "channel_genre": "Movies",
-    "license_key": "61e47307cfbfa6859b128867781ac669:8c6fa562ef45b33ce2eabd47eb96fdfe",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQYeRzB8+/poWbEohneBrGaRoFTmFncmEiBnN2YzI5OQ=="
-  },
-  {
-    "language": "English",
-    "channel_id": "141094",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src716/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/MirrorNow.png",
-    "channel_name": "Mirror Now",
-    "channel_genre": "English",
-    "license_key": "60f1f30d91f3859b65e8dd3d5e15f3e6:d7ae33273eca6bdee0897173a18ad9e0",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQYPHzDZHzhZtl6N09XhXz5hoFTmFncmEiBnNyYzcxNg=="
-  },
-  {
-    "language": "News",
-    "channel_id": "149040",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc226/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_Nation.png",
-    "channel_name": "News Nation",
-    "channel_genre": "News",
-    "license_key": "66086aca5dbd0fd0d6587e4c0b1de3ae:f60f68c997cee7137d79b7c6b4d2e691",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQZghqyl29D9DWWH5MCx3jrhoFTmFncmEiBnN2YzIyNg=="
-  },
-  {
-    "language": "News",
-    "channel_id": "144650",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc218/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Tez.png",
-    "channel_name": "Good News Today",
-    "channel_genre": "News",
-    "license_key": "248b4a47b3aa07dbd9dfff2b1e388a22:13f999aa71c595257a8a0f573d4b5501",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQJItKR7OqB9vZ3/8rHjiKIhoFTmFncmEiBnN2YzIxOA=="
-  },
-  {
-    "language": "News",
-    "channel_id": "149148",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src733/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_News.png",
-    "channel_name": "Zee News",
-    "channel_genre": "News",
-    "license_key": "a98bdcdd887cb181b775f11dc4e5744e:7e36e1b978a391ce679cb592def65aff",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQqYvc3Yh8sYG3dfEdxOV0ThoFTmFncmEiBnNyYzczMw=="
-  },
-  {
-    "language": "Punjabi",
-    "channel_id": "144942",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src651/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Chardikla_Time_TV.png",
-    "channel_name": "Chardikla Time TV",
-    "channel_genre": "Punjabi",
-    "license_key": "80f4a5b91bb503cc700a06a5cad0a3e5:fbde5b2a15239ba65139bf7e0c7dbbc3",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQgPSluRu1A8xwCgalytCj5RoFTmFncmEiBnNyYzY1MQ=="
-  },
-  {
-    "language": "English",
-    "channel_id": "141137",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src736/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Discovery_Turbo.png",
-    "channel_name": "Discovery Turbo",
-    "channel_genre": "English",
-    "license_key": "12845c8a0e985d0ddec9587a3c231413:08fa33235e2cea59ddd09868c026f055",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQEoRcig6YXQ3eyVh6PCMUExoFTmFncmEiBnNyYzczNg=="
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "141158",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src704/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Chintu_TV.png",
-    "channel_name": "Chintu TV",
-    "channel_genre": "Kannada",
-    "license_key": "4a0f4f6f55e78fa36036aa0464420c8f:9d6fb2d425d0e124c206b08886ae5e94",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQSg9Pb1Xnj6NgNqoEZEIMjxoFTmFncmEiBnNyYzcwNA=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141104",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src703/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kochu_TV.png",
-    "channel_name": "Kochu TV",
-    "channel_genre": "Malayalam",
-    "license_key": "37d6e8d08c644db8f1e9f9bbc7989bee:a3d596629479189eaf57d4b778ccbe6e",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQN9bo0IxkTbjx6fm7x5ib7hoFTmFncmEiBnNyYzcwMw=="
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "141102",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src702/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kushi_TV.png",
-    "channel_name": "Kushi TV",
-    "channel_genre": "Telugu",
-    "license_key": "31def20329b725ddfc0031c18c7b708f:02a6e76d40fe09e97262453a07247e46",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQMd7yAym3Jd38ADHBjHtwjxoFTmFncmEiBnNyYzcwMg=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "149119",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src608/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/D_Tamil.png",
-    "channel_name": "D Tamil",
-    "channel_genre": "Tamil",
-    "license_key": "34fbdc6f17790b26553bc5d1cf27adb4:127eb5f37b64ed4c32c40dd4197bc25d",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQNPvcbxd5CyZVO8XRzyettBoFTmFncmEiBnNyYzYwOA=="
-  },
-  {
-    "language": "Music",
-    "channel_id": "149045",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc305/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeZing.png",
-    "channel_name": "Zing",
-    "channel_genre": "Music",
-    "license_key": "bde076c7a56b49bf3f1b363fcaae173c:7d701606977919cf818986c90ecd5ffb",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQveB2x6VrSb8/GzY/yq4XPBoFTmFncmEiBnN2YzMwNQ=="
-  },
-  {
-    "language": "Music",
-    "channel_id": "143296",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src673/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zoom.png",
-    "channel_name": "ZOOM",
-    "channel_genre": "Music",
-    "license_key": "96c30ff1327283a3f1cc150258034bc6:540b729e5f312b9b208fe34929b62e13",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQlsMP8TJyg6PxzBUCWANLxhoFTmFncmEiBnNyYzY3Mw=="
-  },
-  {
-    "language": "Unknown",
-    "channel_id": "143221",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src632/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Prarthana_Life.png",
-    "channel_name": "Prarthana Life",
-    "channel_genre": "Unknown",
-    "license_key": "a50e16fde4d7bfa101f298e0e13b74c2:5e6c9a60285787f1a747a8adf13b9ae3",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQpQ4W/eTXv6EB8pjg4Tt0whoFTmFncmEiBnNyYzYzMg=="
-  },
-  {
-    "language": "Marathi",
-    "channel_id": "144648",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc215/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ABP_Majha.png",
-    "channel_name": "ABP Majha",
-    "channel_genre": "Marathi",
-    "license_key": "c4800e332e7baddd20ab2067a3f01042:071fe2fc427c7f708c4141b3f6087247",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQxIAOMy57rd0gqyBno/AQQhoFTmFncmEiBnN2YzIxNQ=="
-  },
-  {
-    "language": "Assamese",
-    "channel_id": "144969",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src722/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Rang.png",
-    "channel_name": "Rang",
-    "channel_genre": "Assamese",
-    "license_key": "45f6a31c40ccbd3e7a09fdacb5b81674:b57633309d04efd005fd314105570bce",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQRfajHEDMvT56Cf2stbgWdBoFTmFncmEiBnNyYzcyMg=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "143292",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc301/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Zee_Tamil.png",
-    "channel_name": "Zee Tamil",
-    "channel_genre": "Tamil",
-    "license_key": "46e983166847b5f561e373534ed5f205:b31f711c7b8894200e3f95e8a2bed218",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQRumDFmhHtfVh43NTTtXyBRoFTmFncmEiBnN2YzMwMQ=="
-  },
-  {
-    "language": "Assamese",
-    "channel_id": "144970",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src623/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Pratidin_News.png",
-    "channel_name": "Pratidin Time",
-    "channel_genre": "Assamese",
-    "license_key": "9bf82943a93c6dcaa7d52e8ab28b369e:beb3d575a4a39931546ee4152687e66d",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQm/gpQ6k8bcqn1S6Ksos2nhoFTmFncmEiBnNyYzYyMw=="
-  },
-  {
-    "language": "News",
-    "channel_id": "149147",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc288/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_SANGAM.png",
-    "channel_name": "Zee Bharat",
-    "channel_genre": "News",
-    "license_key": "c9bcb8f34018a977c7127e0b7da6db2f:b6cc11588353fa5ebc3b0c20f496f8af",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQyby480AYqXfHEn4LfabbLxoFTmFncmEiBnN2YzI4OA=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141099",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src652/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Manorama_News.png",
-    "channel_name": "Manorama News",
-    "channel_genre": "Malayalam",
-    "license_key": "20a3a3213ce7d3df1a9e603731732773:593b0d711a100f95e4260229c7ddce67",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQIKOjITzn098anmA3MXMncxoFTmFncmEiBnNyYzY1Mg=="
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "141173",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc278/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ABN_Andhra_Jyothi.png",
-    "channel_name": "ABN Andhra Jyothi",
-    "channel_genre": "Telugu",
-    "license_key": "df4fa2803e60764fde42b570910472cb:2fcd3d895d1bb9dc8ee8d770627a3aa4",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQY96qJ9dnX93FBKgoof22mhoFTmFncmEiBnN2YzI3OA=="
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "143264",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src602/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/T_News.png",
-    "channel_name": "T News",
-    "channel_genre": "Telugu",
-    "license_key": "f5ba77f721d899864c79d6efa6b6f411:798361479064e608a393a3f102cf33f3",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ9bp39yHYmYZMedbvprb0ERoFTmFncmEiBnNyYzYwMg=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "143237",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src661/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sathiyam_TV.png",
-    "channel_name": "Sathiyam TV",
-    "channel_genre": "Tamil",
-    "license_key": "3c7387b5a854e756db13ad741a04b9e5:2ea4a63af68c9eb3a9f8dbfaf138e844",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQPHOHtahU51bbE610GgS55RoFTmFncmEiBnNyYzY2MQ=="
-  },
-  {
-    "language": "Bengali",
-    "channel_id": "144642",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src607/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ABP_Ananda.png",
-    "channel_name": "ABP Ananda",
-    "channel_genre": "Bengali",
-    "license_key": "6a2f26ef0d33dd5cb5f905b4e83363ff:3a283c173fdc1ca2cd7cc860018d55ed",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQai8m7w0z3Vy1+QW06DNj/xoFTmFncmEiBnNyYzYwNw=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141086",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src619/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/News_7.png",
-    "channel_name": "News7 Tamil",
-    "channel_genre": "Tamil",
-    "license_key": "d523d1ee959e54f3b86a6484832f9f1c:54c5212c90b07dec0977421a16f1aed9",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ1SPR7pWeVPO4amSEgy+fHBoFTmFncmEiBnNyYzYxOQ=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "143258",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/srcsd543/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sun_News.png",
-    "channel_name": "Sun News",
-    "channel_genre": "Tamil",
-    "license_key": "911af2bd29f4cc8ace45bf59b47eff17:e5170b3360d33bc14c0423b16df5bb8b",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQkRryvSn0zIrORb9ZtH7/FxoFTmFncmEiBXNkNTQz"
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "143275",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/srcsd545/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_Movies.png",
-    "channel_name": "Sun Udaya Movies",
-    "channel_genre": "Kannada",
-    "license_key": "8ce6973fd9ace06a0354b1e6c4b7d2b7:488d5b9866bcfbd570dfa3d545173143",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQjOaXP9ms4GoDVLHmxLfStxoFTmFncmEiBXNkNTQ1"
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "141126",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src626/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Life.png",
-    "channel_name": "Sun Gemini Life",
-    "channel_genre": "Telugu",
-    "license_key": "dbb1cd8d0f409dfacf2735a4778d3cc0:549172cb897ceee85282a21b4bc135b5",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ27HNjQ9AnfrPJzWkd408wBoFTmFncmEiBnNyYzYyNg=="
-  },
-  {
-    "language": "Unknown",
-    "channel_id": "141172",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc214/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Alankar_TV.png",
-    "channel_name": "Alankar",
-    "channel_genre": "Unknown",
-    "license_key": "b80c2f714f96d15fec3b2cd21179dc37:38793a8a56705971a3934b7c64813092",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQqXeuv1vBzEz5MxGaPfySFhoFTmFncmEiBnN2YzIxNA=="
-  },
-  {
-    "language": "Bengali",
-    "channel_id": "143242",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src729/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyAATH.png",
-    "channel_name": "Sony aath",
-    "channel_genre": "Bengali",
-    "license_key": "30f1efaf610cc80d135f50332ab863d2:6d886ccf2d83cb64ad7f2b0975f2607c",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQMPHvr2EMyA0TX1AzKrhj0hoFTmFncmEiBnNyYzcyOQ=="
-  },
-  {
-    "language": "Bengali",
-    "channel_id": "141176",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src727/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Aakaash_bangla.png",
-    "channel_name": "Aakash Aath",
-    "channel_genre": "Bengali",
-    "license_key": "6946a2d8549ac54dcb41b935498d0a3f:55eac982914505baa87c124927b76737",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQaUai2FSaxU3LQbk1SY0KPxoFTmFncmEiBnNyYzcyNw=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141052",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src663/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Makkal_TV.png",
-    "channel_name": "Makkal TV",
-    "channel_genre": "Tamil",
-    "license_key": "83c74c5c810f0bb02ca6cd321a0cbfbb:27c2d2e0563f1242e51a048c3f42ee62",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQg8dMXIEPC7Asps0yGgy/uxoFTmFncmEiBnNyYzY2Mw=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141114",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src644/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kairali_TV.png",
-    "channel_name": "Kairali TV",
-    "channel_genre": "Malayalam",
-    "license_key": "869bb0265feda603addd615e3b0ca361:356d632b83daaad54cb8cc166842f043",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQhpuwJl/tpgOt3WFeOwyjYRoFTmFncmEiBnNyYzY0NA=="
-  },
-  {
-    "language": "Odia",
-    "channel_id": "143290",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src658/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeSarthak.png",
-    "channel_name": "Zee Sarthak",
-    "channel_genre": "Odia",
-    "license_key": "6b2080b96bdf0f6ac9f7b1e0454231d9:746bc9e4831fd6c937b79287ccd5a560",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQayCAuWvfD2rJ97HgRUIx2RoFTmFncmEiBnNyYzY1OA=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141170",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src646/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Amrita_TV.png",
-    "channel_name": "Amrita TV",
-    "channel_genre": "Malayalam",
-    "license_key": "927b50baac3e454fc8aab32d6367eca4:91e77ec4a151857f070b1cff3cc63285",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQkntQuqw+RU/IqrMtY2fspBoFTmFncmEiBnNyYzY0Ng=="
-  },
-  {
-    "language": "News",
-    "channel_id": "149133",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src664/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Kalinga.png",
-    "channel_name": "Zee Delhi NCR Haryana",
-    "channel_genre": "News",
-    "license_key": "d13e0fea08c775130cc53976b71d537c:5ab8399a4aacaf2121aa434451c25fde",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ0T4P6gjHdRMMxTl2tx1TfBoFTmFncmEiBnNyYzY2NA=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141115",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src653/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kairali_People_TV.png",
-    "channel_name": "Kairali News",
-    "channel_genre": "Malayalam",
-    "license_key": "4c0fa9b77894150868cadbe7357dac52:8d8c6b161fecfd0c320a545b944fa481",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQTA+pt3iUFQhoytvnNX2sUhoFTmFncmEiBnNyYzY1Mw=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "143279",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src693/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Vasanth_TV.png",
-    "channel_name": "Vasanth TV",
-    "channel_genre": "Tamil",
-    "license_key": "d1cdab97c847332d90ae9ab0a9c4847a:84cebcedf599b48fcd905a0ada9aec77",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ0c2rl8hHMy2QrpqwqcSEehoFTmFncmEiBnNyYzY5Mw=="
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "141127",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src625/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Comedy.png",
-    "channel_name": "Sun Gemini Comedy",
-    "channel_genre": "Telugu",
-    "license_key": "8597999d973af3197a07b10d8e8e3ed8:ca8983a724050e24f286bd20fa2beeb9",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQhZeZnZc68xl6B7ENjo4+2BoFTmFncmEiBnNyYzYyNQ=="
-  },
-  {
-    "language": "Marathi",
-    "channel_id": "143234",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src615/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sangeet_Marathi.png",
-    "channel_name": "Sangeet Marathi",
-    "channel_genre": "Marathi",
-    "license_key": "084db9d1fbba4a854a156df378691a03:df1f9616b2bd32fdfcd8674e01415abd",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQCE250fu6SoVKFW3zeGkaAxoFTmFncmEiBnNyYzYxNQ=="
-  },
-  {
-    "language": "Bhojpuri",
-    "channel_id": "149050",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc291/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sangeet_Bhojpuri.png",
-    "channel_name": "Sangeet Bhojpuri",
-    "channel_genre": "Bhojpuri",
-    "license_key": "d7311c372837e8da1a17bef14821290d:f3c5219ff3cf5701f85b694c271ff24f",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ1zEcNyg36NoaF77xSCEpDRoFTmFncmEiBnN2YzI5MQ=="
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "143276",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd514/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_Music.png",
-    "channel_name": "Sun Udaya Music",
-    "channel_genre": "Kannada",
-    "license_key": "0506cc17fa83695639a61286c5b2732a:4d4de6170e74884bbdd2a5f5ee783bb0",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQBQbMF/qDaVY5phKGxbJzKhoFTmFncmEiBWhkNTE0"
-  },
-  {
-    "language": "Unknown",
-    "channel_id": "143266",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src672/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Tarang_Music.png",
-    "channel_name": "Tarang Music",
-    "channel_genre": "Unknown",
-    "license_key": "00979d56e6c27baf842a779d60020e33:9e5aaa55a769232fd1dd6e8b82ab6c5a",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQAJedVubCe6+EKnedYAIOMxoFTmFncmEiBnNyYzY3Mg=="
-  },
-  {
-    "language": "English",
-    "channel_id": "143247",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd524/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sony_Pix_HD.png",
-    "channel_name": "Sony Pix HD",
-    "channel_genre": "English",
-    "license_key": "227833f064583b08c9afdc074a3e6545:7682ff75237feeb6ba9fc9075c45cd71",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQIngz8GRYOwjJr9wHSj5lRRoFTmFncmEiBWhkNTI0"
-  },
-  {
-    "language": "Assamese",
-    "channel_id": "144975",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src606/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Jonack.png",
-    "channel_name": "Jonack",
-    "channel_genre": "Assamese",
-    "license_key": "76d9b7926ad20079d3da4711c623ed54:7129b94749455f4045ed30292d15632e",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQzG135CW25mt/jxsTThvw0BoFTmFncmEiBnNyYzYwNg=="
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "143278",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc265/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/V6_News.png",
-    "channel_name": "V6 News",
-    "channel_genre": "Telugu",
-    "license_key": "9dc1b3033cdd05fc2ee7aa94a23b42a5:a28d65727f7bc21be94d25d015abe813",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQncGzAzzdBfwu56qUojtCpRoFTmFncmEiBnN2YzI2NQ=="
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "143223",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc225/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Public_Music.png",
-    "channel_name": "Public Music",
-    "channel_genre": "Kannada",
-    "license_key": "0d2a6d20469d4ad1b49708c9f98a750a:b8cbd009e81668442980dde52cfd1fcc",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQDSptIEadStG0lwjJ+Yp1ChoFTmFncmEiBnN2YzIyNQ=="
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "143224",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc296/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Public_TV.png",
-    "channel_name": "Public TV",
-    "channel_genre": "Kannada",
-    "license_key": "3f30cd19f7f9613892cd0d14044a576f:08bf866963a27b1b7e240b5652fca00b",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQPzDNGff5YTiSzQ0UBEpXbxoFTmFncmEiBnN2YzI5Ng=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141097",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src649/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Mathrubhumi_News.png",
-    "channel_name": "Mathrubhumi News",
-    "channel_genre": "Malayalam",
-    "license_key": "6cea3fbe70a7697f81a7289204ee7ed1:2dbb39a5b8034ba003f05c726d0be8fc",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQbOo/vnCnaX+BpyiSBO5+0RoFTmFncmEiBnNyYzY0OQ=="
-  },
-  {
-    "language": "Odia",
-    "channel_id": "141108",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc256/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kalinga_TV.png",
-    "channel_name": "Kalinga TV",
-    "channel_genre": "Odia",
-    "license_key": "a12c5c69aabf73d614a5d02ea77a028d:255d12873265a27aa23036a96e51f39b",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQoSxcaaq/c9YUpdAup3oCjRoFTmFncmEiBnN2YzI1Ng=="
-  },
-  {
-    "language": "Devotional",
-    "channel_id": "144640",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src643/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Peace_of_Mind.png",
-    "channel_name": "Peace of Mind",
-    "channel_genre": "Devotional",
-    "license_key": "2b40d7ea04ebd07da7397aa9f24fdf4e:2127b9abeac607dd0c397a766a1f70ff",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQK0DX6gTr0H2nOXqp8k/fThoFTmFncmEiBnNyYzY0Mw=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141118",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src654/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Janam_TV.png",
-    "channel_name": "Janam TV",
-    "channel_genre": "Malayalam",
-    "license_key": "04296bbe5707e6261315efd8d912fd72:cbe37ebd952acbfb1e73d6173538c612",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQBClrvlcH5iYTFe/Y2RL9choFTmFncmEiBnNyYzY1NA=="
-  },
-  {
-    "language": "Infotainment",
-    "channel_id": "141163",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd531/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyBBCEarthHin.png",
-    "channel_name": "Sony BBC Earth HD",
-    "channel_genre": "Infotainment",
-    "license_key": "6d131a8b5254b255c3224916b5eb5d98:f2c283426813e822276c95c2ac0d5026",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQbRMai1JUslXDIkkWtetdmBoFTmFncmEiBWhkNTMx"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "143267",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src617/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Thanthi_TV.png",
-    "channel_name": "Thanthi TV",
-    "channel_genre": "Tamil",
-    "license_key": "22f8cf7e4731467e24f03624e460eb87:5f2aec3ca86531320d0961300562af12",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQIvjPfkcxRn4k8DYk5GDrhxoFTmFncmEiBnNyYzYxNw=="
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "141072",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc246/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/10_TV.png",
-    "channel_name": "10 TV",
-    "channel_genre": "Telugu",
-    "license_key": "5cb49b5641534db3f99fe45c1f7774f9:3a3d8184a019da381a8bec4dad5136e5",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQXLSbVkFTTbP5n+RcH3d0+RoFTmFncmEiBnN2YzI0Ng=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141096",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd511/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Mazavali_Manorama_HD.png",
-    "channel_name": "Mazhavil Manorama HD",
-    "channel_genre": "Malayalam",
-    "license_key": "0d89660afb5866d0bd52a97d2c40ba3c:8474f570e47672789b458a46826c56dd",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQDYlmCvtYZtC9Uql9LEC6PBoFTmFncmEiBWhkNTEx"
-  },
-  {
-    "language": "English",
-    "channel_id": "143227",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src715/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Republic_TV.png",
-    "channel_name": "Republic TV",
-    "channel_genre": "English",
-    "license_key": "b865e88f71b4d72d293614ffd2b9ee4e:6474be8de5d0320655c09107df769ab4",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQuGXoj3G01y0pNhT/0rnuThoFTmFncmEiBnNyYzcxNQ=="
-  },
-  {
-    "language": "Sports",
-    "channel_id": "144727",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd515/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Dsports_HD.png",
-    "channel_name": "Eurosport HD",
-    "channel_genre": "Sports",
-    "license_key": "853303d8276fb56821e50afe3fa17f25:58842f644b445920ce29234261bcecca",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQhTMD2CdvtWgh5Qr+P6F/JRoFTmFncmEiBWhkNTE1"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141060",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd501/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sun_TV_HD.png",
-    "channel_name": "Sun TV HD",
-    "channel_genre": "Tamil",
-    "license_key": "e010b3618528096e930c1c72501b6016:3fb73c337ec0ead8adc504243babbdb2",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQ4BCzYYUoCW6TDBxyUBtgFhoFTmFncmEiBWhkNTAx"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141059",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd502/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/KTV_HD.png",
-    "channel_name": "K TV HD",
-    "channel_genre": "Tamil",
-    "license_key": "882777783626340c7a1d59a871a301cf:ad72fe0d7e9092a4dc9e71aedfc29caf",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQXYrUSB+LRChE++tuepdQ7xoFTmFncmEiBWhkNTAy"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141058",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd516/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sun_Life.png",
-    "channel_name": "Sun Life TV",
-    "channel_genre": "Tamil",
-    "license_key": "6e020e8591908bc066e95022962c3042:2f7b5d3f89485281d27a73687f629b3b",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQXYrUSB+LRChE++tuepdQ7xoFTmFncmEiBWhkNTAy"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141070",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd503/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sun_Music_HD.png",
-    "channel_name": "Sun Music HD",
-    "channel_genre": "Tamil",
-    "license_key": "85bfd9cce3fa2471340792430c53f26e:2dd2093ecc27958ecc54a505ab284098",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQhb/ZzOP6JHE0B5JDDFPybhoFTmFncmEiBWhkNTAz"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141057",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd507/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Adithya_TV.png",
-    "channel_name": "Adithya TV",
-    "channel_genre": "Tamil",
-    "license_key": "bfb9159440d27a1ba58e37cf3cd70cd9:a5517888854b89b126f14b0031fc3eb8",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQhb/ZzOP6JHE0B5JDDFPybhoFTmFncmEiBWhkNTAz"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141157",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src701/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Chutti_TV.png",
-    "channel_name": "Chutti TV",
-    "channel_genre": "Tamil",
-    "license_key": "85bfd9cce3fa2471340792430c53f26e:2dd2093ecc27958ecc54a505ab284098",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQhb/ZzOP6JHE0B5JDDFPybhoFTmFncmEiBWhkNTAz"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "149054",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc287/dth.mpd",
-    "channel_logo": "https://tataprime.wordpress.com/wp-content/uploads/2024/03/20240313_0159072608720790962587693.png",
-    "channel_name": "Moon TV",
-    "channel_genre": "Tamil",
-    "license_key": "38b7d64d20b1e87c8b9ca5b57a693881:266dbbe7e9ac85a2aa8f47eac46f6eb5",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQhb/ZzOP6JHE0B5JDDFPybhoFTmFncmEiBWhkNTAz"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141178",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src605/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Vaanavil_TV.png",
-    "channel_name": "Vaanavil",
-    "channel_genre": "Tamil",
-    "license_key": "172bd520f386d1381206862db43b88af:97594f286ab3f97d14728395653454ee",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQhb/ZzOP6JHE0B5JDDFPybhoFTmFncmEiBWhkNTAz"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141095",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src611/dth.mpd",
-    "channel_logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-111-j5fl5xo8-v1/imageContent-111-j5fl5xo8-m1.png",
-    "channel_name": "Mega TV",
-    "channel_genre": "Tamil",
-    "license_key": "ff61aca1efd85879fbeac5037e8d432b:b2dc731178aa25ce6e1efc09311ea0ae",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQhb/ZzOP6JHE0B5JDDFPybhoFTmFncmEiBWhkNTAz"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "149129",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src670/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sony_Ten_4.png",
-    "channel_name": "Sony Sports Ten 4 Tamil",
-    "channel_genre": "Tamil",
-    "license_key": "85af0ae251df47a894bb204e78ef8e6c:14d7f79e6378c83d71562767924959af",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQhb/ZzOP6JHE0B5JDDFPybhoFTmFncmEiBWhkNTAz"
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "143225",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src621/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Puthiya_Thalaimurai.png",
-    "channel_name": "Puthiya Thalaimurai",
-    "channel_genre": "Tamil",
-    "license_key": "b0a501869fbebdfd12624cbe650a8f81:dfe2de9d2de25ec3f759600e40c0159b",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQhb/ZzOP6JHE0B5JDDFPybhoFTmFncmEiBWhkNTAz"
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "141049",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd504/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_TV_HD.png",
-    "channel_name": "Sun Gemini HD",
-    "channel_genre": "Telugu",
-    "license_key": "c5aec6fa7ca6782e778477269f4b028a:90c6c5586d0cb20749ebe5fc3181b419",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQxa7G+nymeC53hHcmn0sCihoFTmFncmEiBWhkNTA0"
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "141045",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd509/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Music_HD.png",
-    "channel_name": "Sun Gemini Music HD",
-    "channel_genre": "Telugu",
-    "license_key": "4a12a01708b6ffdadafbbe8775a75486:1ce96182f53556439e3c0a126d096d55",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQShKgFwi2/9ra+76HdadUhhoFTmFncmEiBWhkNTA5"
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "141046",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd510/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Surya_HD.png",
-    "channel_name": "Sun Surya HD",
-    "channel_genre": "Malayalam",
-    "license_key": "92e017fcec20e3805a51dda8d32f2c75:a62da22e017b52b32ba6a92d711bf6e0",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQkuAX/Owg44BaUd2o0y8sdRoFTmFncmEiBWhkNTEw"
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "143277",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd512/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_HD.png",
-    "channel_name": "Sun Udaya HD",
-    "channel_genre": "Kannada",
-    "license_key": "37628d404bbf1ff1ae796b0c2d1dd6d1:e2b73245f55dabd2877d929f7c08d6a7",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQN2KNQEu/H/GueWsMLR3W0RoFTmFncmEiBWhkNTEy"
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "141141",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src669/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/R.Kannada.png",
-    "channel_name": "R.Kannada",
-    "channel_genre": "Kannada",
-    "license_key": "a8173a42d87796d41bb269eb669eacce:1e690329d60011b97e2d11aeafc23eac",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQqBc6Qth3ltQbsmnrZp6szhoFTmFncmEiBnNyYzY2OQ=="
-  },
-  {
-    "language": "Punjabi",
-    "channel_id": "149058",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc272/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Pitaara.png",
-    "channel_name": "Pitaara",
-    "channel_genre": "Punjabi",
-    "license_key": "d8fad304d82d94710e6a21ff1601fd23:42e4913b58e5d670722ae2bbfc1e4ce6",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ2PrTBNgtlHEOaiH/FgH9IxoFTmFncmEiBnN2YzI3Mg=="
-  },
-  {
-    "language": "Punjabi",
-    "channel_id": "149072",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc243/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/PTC_News.png",
-    "channel_name": "PTC News",
-    "channel_genre": "Punjabi",
-    "license_key": "80be21479e682a0d813449b5e7444ecd:79482c3f6e7b35aacb81520aa878662b",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQje3HiIeH1/TEYw8CnKrqvBoFTmFncmEiBnN2YzI0Mw=="
-  },
-  {
-    "language": "Punjabi",
-    "channel_id": "149070",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc245/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/PTC_Punjabi.png",
-    "channel_name": "PTC Punjabi",
-    "channel_genre": "Punjabi",
-    "license_key": "abddb736b48f078c49d67b40e34f2c31:d8141ada386848b6951e790a26c97c99",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQq923NrSPB4xJ1ntA408sMRoFTmFncmEiBnN2YzI0NQ=="
-  },
-  {
-    "language": "Punjabi",
-    "channel_id": "149073",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc242/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/PTC_Simran.png",
-    "channel_name": "PTC Simran",
-    "channel_genre": "Punjabi",
-    "license_key": "e765f7aab20f36aeb2f4fec61fb53646:68a421312e2e6b20904b8e1bbd0b74d7",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ52X3qrIPNq6y9P7GH7U2RhoFTmFncmEiBnN2YzI0Mg=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141050",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src603/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Kalaignar_TV.png",
-    "channel_name": "Kalaignar TV",
-    "channel_genre": "Tamil",
-    "license_key": "a7048e095bf29c4e89da1e5b2e359fb9:85a8cf2900f35d400b504b87236ef9a7",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQpwSOCVvynE6J2h5bLjWfuRoFTmFncmEiBnNyYzYwMw=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "141110",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src614/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Kalaignar_Seithigal.png",
-    "channel_name": "Kalaignar Seithigal",
-    "channel_genre": "Tamil",
-    "license_key": "51519e56d4ad2a5c16b28c35ba777be2:fc2c1da5d84c77c5ac983179193b90eb",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQUVGeVtStKlwWsow1und74hoFTmFncmEiBnNyYzYxNA=="
-  },
-  {
-    "language": "Bengali",
-    "channel_id": "144653",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src648/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/CTVN_AKD_Plus.png",
-    "channel_name": "Ctvn Akd Plus",
-    "channel_genre": "Bengali",
-    "license_key": "37e1caca394513b799a64b5485bfe82d:010f8037383363ffc76150f8f4426454",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQN+HKyjlFE7eZpktUhb/oLRoFTmFncmEiBnNyYzY0OA=="
-  },
-  {
-    "language": "Bengali",
-    "channel_id": "144652",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc221/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Calcutta_News.png",
-    "channel_name": "Calcutta News",
-    "channel_genre": "Bengali",
-    "license_key": "4a64f9e9af8eb2144ebaa67fadb19a84:d92dfa3fb37f357c36224594af6b4da1",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQSmT56a+OshROuqZ/rbGahBoFTmFncmEiBnN2YzIyMQ=="
-  },
-  {
-    "language": "Bengali",
-    "channel_id": "141103",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src637/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kolkata_TV.png",
-    "channel_name": "Kolkata TV",
-    "channel_genre": "Bengali",
-    "license_key": "5a16b25e8ef6feb3f28d967493f9d4e4:5ac1f6f35585ab986c879b8467d04902",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQWhayXo72/rPyjZZ0k/nU5BoFTmFncmEiBnNyYzYzNw=="
-  },
-  {
-    "language": "Movies",
-    "channel_id": "149068",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc249/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Kadak.png",
-    "channel_name": "B4U Kadak",
-    "channel_genre": "Movies",
-    "license_key": "efcf2fc379c27d86dab77f18ae1b4c95:22991e474f1576eec3e90e6b3852fb50",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ788vw3nCfYbat38YrhtMlRoFTmFncmEiBnN2YzI0OQ=="
-  },
-  {
-    "language": "Telugu",
-    "channel_id": "143293",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src713/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTeluguHD.png",
-    "channel_name": "Zee Telugu HD",
-    "channel_genre": "Telugu",
-    "license_key": "354a07e8ba9bf97af0361f053eddab9e:e415b0fe5146330f28027a1bc4ce6da1",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQNUoH6Lqb+XrwNh8FPt2rnhoFTmFncmEiBnNyYzcxMw=="
-  },
-  {
-    "language": "Entertainment",
-    "channel_id": "149125",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc309/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/BigMagic.png",
-    "channel_name": "Big Magic",
-    "channel_genre": "Entertainment",
-    "license_key": "1b7d93f5d3726a7ee4c15f36b55886c9:f65ec15fc01eca1627117c11a6757dc0",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQG32T9dNyan7kwV82tViGyRoFTmFncmEiBnN2YzMwOQ=="
-  },
-  {
-    "language": "Marathi",
-    "channel_id": "143288",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd501/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeMarathiHD.png",
-    "channel_name": "Zee Marathi HD",
-    "channel_genre": "Marathi",
-    "license_key": "e010b3618528096e930c1c72501b6016:3fb73c337ec0ead8adc504243babbdb2",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQ4BCzYYUoCW6TDBxyUBtgFhoFTmFncmEiBWhkNTAx"
-  },
-  {
-    "language": "Entertainment",
-    "channel_id": "143252",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc213/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyWAH.png",
-    "channel_name": "Sony Wah",
-    "channel_genre": "Entertainment",
-    "license_key": "04d35b3f77b41399f4ddffdaddd53fd6:7fc8d6f88bb424fcdfc4d682a229a450",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQBNNbP3e0E5n03f/a3dU/1hoFTmFncmEiBnN2YzIxMw=="
-  },
-  {
-    "language": "Marathi",
-    "channel_id": "149144",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src700/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Jai_Maharashtra.png",
-    "channel_name": "Jai Maharashtra",
-    "channel_genre": "Marathi",
-    "license_key": "f6ce4b20dedce32669b75475ebc82e48:bfe4be38997db2f31013d072d119acc3",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ9s5LIN7c4yZpt1R168guSBoFTmFncmEiBnNyYzcwMA=="
-  },
-  {
-    "language": "News",
-    "channel_id": "149066",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc251/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Reporter_TV.png",
-    "channel_name": "Reporter TV",
-    "channel_genre": "News",
-    "license_key": "82dad0d6e11316edb77154f8f2430183:4beb300ebbd8f18c565889eb6ae09d0c",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQgtrQ1uETFu23cVT48kMBgxoFTmFncmEiBnN2YzI1MQ=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "149122",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src627/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/News_J.png",
-    "channel_name": "News J",
-    "channel_genre": "Tamil",
-    "license_key": "a4679da755c3a8750f5c25591a2a5b04:ed2bec73b4bd8e4389e944b3d414e480",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQpGedp1XDqHUPXCVZGipbBBoFTmFncmEiBnNyYzYyNw=="
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "141085",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src665/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_First.png",
-    "channel_name": "News First",
-    "channel_genre": "Kannada",
-    "license_key": "005fbbcb64a303f56f4d4ee501109c84:1b0fe34dfaad43c083c4c5ae1c1c99d1",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQAF+7y2SjA/VvTU7lARCchBoFTmFncmEiBnNyYzY2NQ=="
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "143222",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src694/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Public_Movies.png",
-    "channel_name": "Public Movies",
-    "channel_genre": "Kannada",
-    "license_key": "6a249fc39b74b7c596daa98f19e0a959:4a71e84c4d3e6448cc30a99866e06501",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQaiSfw5t0t8WW2qmPGeCpWRoFTmFncmEiBnNyYzY5NA=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "143259",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src641/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Surya_Comedy.png",
-    "channel_name": "Sun Surya Comedy",
-    "channel_genre": "Malayalam",
-    "license_key": "d255cf334e14380f0c899a775dc20c7f:b200116950f73369c5f8bb11745ed7b3",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ0lXPM04UOA8MiZp3XcIMfxoFTmFncmEiBnNyYzY0MQ=="
-  },
-  {
-    "language": "Bengali",
-    "channel_id": "141054",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc235/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Bangla.png",
-    "channel_name": "TV9 Bangla",
-    "channel_genre": "Bengali",
-    "license_key": "bfb948382967418b31c2fe024a69a9d2:02d03367aa48cd15b077e32cd1e47ecb",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQv7lIOClnQYsxwv4CSmmp0hoFTmFncmEiBnN2YzIzNQ=="
-  },
-  {
-    "language": "Malayalam",
-    "channel_id": "143260",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/srcsd544/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Surya_Movies.png",
-    "channel_name": "Sun Surya Movies",
-    "channel_genre": "Malayalam",
-    "license_key": "59cfa4820e32fd3122b24b2640e93fcc:d450272adc231351e7b20a6a15e6ae16",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQWc+kgg4y/TEisksmQOk/zBoFTmFncmEiBXNkNTQ0"
-  },
-  {
-    "language": "News",
-    "channel_id": "143269",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src723/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Times_Now_Navbharat.png",
-    "channel_name": "Times Now Navbharat",
-    "channel_genre": "News",
-    "license_key": "f5158836c8047215317cd8f33fbcf35e:229c708c0012f377ad6f1ef513db4a3f",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ9RWINsgEchUxfNjzP7zzXhoFTmFncmEiBnNyYzcyMw=="
-  },
-  {
-    "language": "Business News",
-    "channel_id": "149143",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src697/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ET_Now_Swadesh.png",
-    "channel_name": "ET Now Swadesh",
-    "channel_genre": "Business News",
-    "license_key": "813f46b8f87b0b8d8dc510f4a86ed17c:49dfe6ea03e61100aa6663f2432773e3",
-    "key": "no",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQgT9GuPh7C42NxRD0qG7RfBoFTmFncmEiBnNyYzY5Nw=="
-  },
-  {
-    "language": "Bengali",
-    "channel_id": "143283",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svchd12/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaHD.png",
-    "channel_name": "Zee Bangla HD",
-    "channel_genre": "Bengali",
-    "license_key": "76ad28798f0092430a39fd93ad501d37:ffd55aad08d98a95fcd7d1caffa449cf",
-    "key": "yes",
-    "pssh": "AAAARHBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACQIARIQdq0oeY8AkkMKOf2TrVAdNxoFTmFncmEiB3N2Y2hkMTI="
-  },
-  {
-    "language": "Kannada",
-    "channel_id": "141122",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc287/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Kannada_News.png",
-    "channel_name": "Zee Kannada News",
-    "channel_genre": "Kannada",
-    "license_key": "11ded13ab4bdc6865c853c6b8e3499e1:5d3302e8d4eb577a74664a61f6278fb9",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQt1slpGjsluT3czqfecKUmhoFTmFncmEiBnN2YzI4Nw=="
-  },
-  {
-    "language": "Tamil",
-    "channel_id": "143271",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd533/dth.mpd",
-    "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/SUN_Neo_HD.png",
-    "channel_name": "Sun Neo HD",
-    "channel_genre": "Tamil",
-    "license_key": "753e7adb090a102f7c4c102f4298d8ac:bf5953dccbe33d2afde7a25c9576c3a7",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQdT562wkKEC98TBAvQpjYrBoFTmFncmEiBWhkNTMz"
-  },
-  {
-    "language": "English",
-    "channel_id": "149061",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd540/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Jay_Jagannath.png",
-    "channel_name": "Jay Jagannath",
-    "channel_genre": "English",
-    "license_key": "1bb2a6da15fc7e42bcd519e301487b85:fe5700173b67019013fc759f378d40c7",
-    "key": "yes",
-    "pssh": "AAAAQnBzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACIIARIQG7Km2hX8fkK81RnjAUh7hRoFTmFncmEiBWhkNTQw"
-  },
-  {
-    "language": "Unknown",
-    "channel_id": "149048",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc293/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Filamchi_Bhojpuri.png",
-    "channel_name": "EPIC Bhojpuri",
-    "channel_genre": "Unknown",
-    "license_key": "5e7db5597dd567c4404fe8aa5742725f:ff9adc2523a42f97d3a46dbec823665d",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQXn21WX3VZ8RAT+iqV0JyXxoFTmFncmEiBnN2YzI5Mw=="
-  },
-  {
-    "language": "Unknown",
-    "channel_id": "143282",
-    "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src660/dth.mpd",
-    "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaSonar.png",
-    "channel_name": "Zee Bangla Sonar",
-    "channel_genre": "Unknown",
-    "license_key": "faf9c843949b036bd54c34a3a2027e9a:d0aebe320106e76da87ed94a9ebf41e3",
-    "key": "yes",
-    "pssh": "AAAAQ3Bzc2gAAAAA7e+LqXnWSs6jyCfc1R0h7QAAACMIARIQ+vnIQ5SbA2vVTDSjogJ+mhoFTmFncmEiBnNyYzY2MA=="
-  }
+    {
+        "language": "Tamil",
+        "channel_id": "141060",
+        "channel_url": "https://sundirectgo.pc.cdn.bitgravity.com/bpk-tv/Suntvhdnew/output/index.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sun_TV_HD.png",
+        "channel_name": "Sun TV HD"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141059",
+        "channel_url": "https://sundirectgo.pc.cdn.bitgravity.com/bpk-tv/Ktvhdnew/output/index.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/KTV_HD.png",
+        "channel_name": "KTV HD"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141058",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src728/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sun_Life.png",
+        "channel_name": "Sun Life"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141057",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src672/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Adithya_TV.png",
+        "channel_name": "Adithya TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141050",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src603/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Kalaignar_TV.png",
+        "channel_name": "Kalaignar TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141051",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src604/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Jaya_TV_HD.png",
+        "channel_name": "Jaya TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141052",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src663/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Makkal_TV.png",
+        "channel_name": "Makkal TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "144953",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src743/dth.mpd",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DD Tamil-35.png",
+        "channel_name": "DD Tamil"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "143297",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143297_fbf437df-7687-4708-9c30-f7a6faa12b5a.png",
+        "channel_name": "Star Vijay"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141071",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141071_cb8e220e-8c81-4519-9fe2-e39c218a20e2.png",
+        "channel_name": "Colors Tamil"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141084",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141084_ef9d4bd2-e89b-49bb-8edc-5e688967efd3.png",
+        "channel_name": "Sony Vizha HD"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141178",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src605/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Vaanavil_TV.png",
+        "channel_name": "Vaanavil"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "143292",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc301/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Zee_Tamil.png",
+        "channel_name": "Zee Tamil"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "143279",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src693/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Vasanth_TV.png",
+        "channel_name": "Vasanth TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141095",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src611/dth.mpd",
+        "channel_logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/imageContent-111-j5fl5xo8-v1/imageContent-111-j5fl5xo8-m1.png",
+        "channel_name": "Mega TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "149054",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc287/dth.mpd",
+        "channel_logo": "https://tataprime.wordpress.com/wp-content/uploads/2024/03/20240313_0159072608720790962587693.png",
+        "channel_name": "Moon TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "149119",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src608/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/D_Tamil.png",
+        "channel_name": "D Tamil"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141070",
+        "channel_url": "https://sundirectgo.pc.cdn.bitgravity.com/bpk-tv/SunMusichdnew/output/index.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sun_Music_HD.png",
+        "channel_name": "Sun Music HD"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141112",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src612/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Isaiaruvi.png",
+        "channel_name": "Kalaignar Isai Aruvi"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "149120",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src620/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Jaya_Max.png",
+        "channel_name": "Jaya Max"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141111",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src613/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Murasu_TV.png",
+        "channel_name": "Kalaignar Murasu TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "143281",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src659/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/J_Movies.png",
+        "channel_name": "J Movies"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "1719946",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1719946_640e0862-38f9-4a7a-b7e4-e7f1f165ec17.png",
+        "channel_name": "Zee Thirai"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141110",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src614/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Kalaignar_Seithigal.png",
+        "channel_name": "Kalaignar Seithigal"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "1707770",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1707770_daf819a4-e739-4216-bb65-a3ce60f18399.png",
+        "channel_name": "News18 Tamil Nadu"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "143258",
+        "channel_url": "https://sundirectgo.pc.cdn.bitgravity.com/bpk-tv/SunNewnew/output/index.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sun_News.png",
+        "channel_name": "Sun News"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "143267",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src617/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Thanthi_TV.png",
+        "channel_name": "Thanthi TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141117",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src618/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Jaya_Plus.png",
+        "channel_name": "Jaya Plus"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141086",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src619/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/News_7.png",
+        "channel_name": "News7 Tamil"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "149122",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src627/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/News_J.png",
+        "channel_name": "News J"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "143225",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src621/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Puthiya_Thalaimurai.png",
+        "channel_name": "Puthiya Thalaimurai"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "149064",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc253/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149064_6ff900ce-cce9-4639-a21e-bc8bf67683e8.png",
+        "channel_name": "Velicham Plus"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "143237",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src661/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sathiyam_TV.png",
+        "channel_name": "Sathiyam TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "149121",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src622/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Chithiram.png",
+        "channel_name": "Kalaignar Chithiram"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "442392",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src724/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/442392_2737e61b-20e5-41eb-9357-feef169fed8a.png",
+        "channel_name": "DD Puducherry"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141109",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src624/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sirippoli.png",
+        "channel_name": "Kalaignar Sirippoli TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "144974",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd518/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144974_ae50dc6e-a220-46d9-8faa-2213cec9d08d.png",
+        "channel_name": "Travel XP Tamil"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "1726093",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc203/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1726093_a29c9639-3cef-4612-b11e-168fb6857cb4.png",
+        "channel_name": "Dhool TV"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141049",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd504/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_TV_HD.png",
+        "channel_name": "Sun Gemini HD"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143300",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143300_6e35a551-12f1-4282-bb5d-9a0b83c1d749.png",
+        "channel_name": "Star Maa"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141125",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141125_bed81a06-f11c-443d-b153-65d960c92194.png",
+        "channel_name": "Sun Gemini Movies HD"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141132",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141132_3f0a6fb1-5772-4f00-9ad5-b7cd64b35fcc.png",
+        "channel_name": "ETV HD"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141127",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src625/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Comedy.png",
+        "channel_name": "Sun Gemini Comedy"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "144961",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/srcsd553/dth.mpd",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DD Yadagiri-159.png",
+        "channel_name": "DD Yadagiri"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "144792",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src735/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144792_f9723d12-12f3-4b66-94d2-eaeacdb62f1d.png",
+        "channel_name": "DD Sapthagiri"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143293",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src713/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTeluguHD.png",
+        "channel_name": "Zee Telugu HD"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141126",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src626/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Life.png",
+        "channel_name": "Sun Gemini Life"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141131",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141131_836447ad-c368-4862-8065-2d5052cee6d7.png",
+        "channel_name": "ETV Life"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141130",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141130_a41739ad-8166-45fa-a2dc-4854524ba68e.png",
+        "channel_name": "ETV Plus"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143285",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143285_4b49f27c-28c7-4064-8b34-3d8c9a6e4251.png",
+        "channel_name": "Zee Cinemalu HD"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143301",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143301_6a856177-81e8-4161-a5e2-bd95436692f6.png",
+        "channel_name": "Star Maa Movies"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141133",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141133_17531bf0-95e4-4001-b505-1a71375042a6.png",
+        "channel_name": "ETV Cinema"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143302",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143302_7309f84a-f1ea-4e4f-bddd-2ab9161ecb79.png",
+        "channel_name": "Star Maa Gold"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141045",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd509/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Gemini_Music_HD.png",
+        "channel_name": "Sun Gemini Music HD"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141134",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141134_05e693cf-f503-4a30-8d0a-a1904aa30493.png",
+        "channel_name": "ETV Andhra Pradesh"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141129",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141129_7b08611d-9877-47f2-8193-f217bdeceb77.png",
+        "channel_name": "ETV Telangana"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143273",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src632/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143273_4b7ce306-a5c3-440c-895b-500c12c6b90e.png",
+        "channel_name": "TV9 Telugu"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143280",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143280_3d2e87e5-e178-4c7e-8cc8-27dbe0feebb1.png",
+        "channel_name": "Zee Telugu News"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "149123",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src633/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149123_e6d441d7-5163-481d-b592-b61c3149d44f.png",
+        "channel_name": "TV5 Telugu"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141078",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc205/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141078_1fb69da2-0b84-4028-96aa-836d74b2d1d4.png",
+        "channel_name": "N TV"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "1719945",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc231/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1719945_1a5e8264-2787-4b8e-99f1-8038e56256cb.png",
+        "channel_name": "Mahaa News"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143278",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc265/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/V6_News.png",
+        "channel_name": "V6 News"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141072",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc246/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/10_TV.png",
+        "channel_name": "10 TV"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143233",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src636/dth.mpd",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Sakshi TV-184.png",
+        "channel_name": "Sakshi TV"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "1719936",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc207/dth.mpd",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Big TV-185.png",
+        "channel_name": "Big Tv"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141173",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc278/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ABN_Andhra_Jyothi.png",
+        "channel_name": "ABN Andhra Jyothi"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143264",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src602/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/T_News.png",
+        "channel_name": "T News"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "1719947",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc232/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1719947_e0d82cc5-8cf9-4e20-a62b-5bad15dc5589.png",
+        "channel_name": "Prime9 Plus"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141135",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141135_ba44b508-bc73-4e87-8365-a14fc3812dea.png",
+        "channel_name": "ETV Music"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "1719944",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc230/dth.mpd",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1719944_c11bb8a9-48e8-451b-82e9-e255ab6b9667.png",
+        "channel_name": "Mahaa Max"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "2135544",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/HM TV-LCN-192.png",
+        "channel_name": "HM TV"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141046",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd510/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Surya_HD.png",
+        "channel_name": "Sun Surya HD"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143304",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143304_2ddfd7ae-dc8c-4424-9696-14ce20f88f95.png",
+        "channel_name": "Asianet"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143260",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/srcsd544/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Surya_Movies.png",
+        "channel_name": "Sun Surya Movies"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141096",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd511/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Mazavali_Manorama_HD.png",
+        "channel_name": "Mazhavil Manorama HD"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143259",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src641/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Surya_Comedy.png",
+        "channel_name": "Sun Surya Comedy"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141128",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141128_48593a5b-53b4-4f00-af79-50ad63d4de21.png",
+        "channel_name": "Flowers TV"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143287",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143287_add1b3a8-5e91-4a4f-b095-e11e4173b108.png",
+        "channel_name": "Zee Keralam"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143305",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143305_3ef1cbac-197b-4269-8537-1ffb40794843.png",
+        "channel_name": "Asianet Plus"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141114",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src644/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kairali_TV.png",
+        "channel_name": "Kairali TV"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141113",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141113_bb8273cd-cdb1-484b-b0e9-b5cbd46cdb26.png",
+        "channel_name": "Kairali We"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141170",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src646/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Amrita_TV.png",
+        "channel_name": "Amrita TV"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "144985",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DD MALAYALAM-OUT.png",
+        "channel_name": "DD Malayalam"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "149044",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149044_7b18e182-dee9-4547-8d6e-5c2c34e52bd7.png",
+        "channel_name": "Kerala Vision"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141119",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141119_9803cca4-020f-49be-a201-333f36c70695.png",
+        "channel_name": "Jaihind"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143306",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143306_1c33d3c4-d2ba-464e-b211-6264b11d42d1.png",
+        "channel_name": "Asianet Movies"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143261",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143261_8c7f9b03-dfc8-42d0-bdd8-ecea0a2cb6bd.png",
+        "channel_name": "Sun Surya Music"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141088",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141088_09b198f1-52e3-4927-bb51-9bf0cfdf332b.png",
+        "channel_name": "News18 Kerala"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141167",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src650/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_News.png",
+        "channel_name": "Asianet News"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141097",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src649/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Mathrubhumi_News.png",
+        "channel_name": "Mathrubhumi News"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141099",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src652/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Manorama_News.png",
+        "channel_name": "Manorama News"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141115",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src653/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kairali_People_TV.png",
+        "channel_name": "Kairali News"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "149042",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149042_1204ffe2-3b1b-40e7-ba4b-71c32bed50d1.png",
+        "channel_name": "Media One"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141118",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src654/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Janam_TV.png",
+        "channel_name": "Janam TV"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143215",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143215_82124f43-983e-4dc6-a128-803a7f0b9ea3.PNG",
+        "channel_name": "24 News"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "149066",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc251/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Reporter_TV.png",
+        "channel_name": "Reporter TV"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "1719933",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1719933_85ae020e-d731-40df-beb4-5740702fd19d.png",
+        "channel_name": "News Malayalam 24*7"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "1719938",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Big TV 24x7-242.png",
+        "channel_name": "Big 24*7"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143231",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143231_25d7505b-345b-44bf-ae30-bb9f5e076bf9.PNG",
+        "channel_name": "Safari"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143277",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd512/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_HD.png",
+        "channel_name": "Sun Udaya HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "141047",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141047_3b4ae53b-78b5-4439-ae5d-4ad4a6449a56.png",
+        "channel_name": "Colors Infinity HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "143247",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd524/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Sony_Pix_HD.png",
+        "channel_name": "Sony Pix HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "144638",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144638_9555a2c7-eb89-4b0f-9d92-a63abaf8bff1.png",
+        "channel_name": "FTV India"
+    },
+    {
+        "language": "English",
+        "channel_id": "141140",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Discovery HD-LCN 951.png",
+        "channel_name": "Discovery HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "141168",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141168_fea088ce-1c90-4a49-b105-06433faf75de.png",
+        "channel_name": "Animal Planet HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "141163",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd531/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyBBCEarthHin.png",
+        "channel_name": "Sony BBC Earth HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "141138",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141138_fd827ea4-67b7-4217-a799-28ce18d3977e.png",
+        "channel_name": "Discovery Science"
+    },
+    {
+        "language": "English",
+        "channel_id": "143270",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143270_6b7e240a-40d8-4fe1-8295-9a385913623f.png",
+        "channel_name": "TLC HD World"
+    },
+    {
+        "language": "English",
+        "channel_id": "149132",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149132_19fb5238-d829-4da7-9622-f26e88b06ae5.png",
+        "channel_name": "Zee Zest"
+    },
+    {
+        "language": "English",
+        "channel_id": "149049",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149049_0bfa3edd-1476-4204-828f-820ecb1bf46e.png",
+        "channel_name": "Epic"
+    },
+    {
+        "language": "English",
+        "channel_id": "708113",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DD GYANDHARSHAN-556.png",
+        "channel_name": "DD Gyandarshan"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "144990",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DD Kisan-557.png",
+        "channel_name": "DD Kisan"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143251",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143251_4a4ff015-8874-4631-8257-c0710893c255.png",
+        "channel_name": "Sony Sports Ten 4 Telugu"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141149",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141149_92b1053b-1924-4b46-98e0-0ea9d6352475.PNG",
+        "channel_name": "Colors Kannada HD"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143275",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/srcsd545/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_Movies.png",
+        "channel_name": "Sun Udaya Movies"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143286",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143286_198c5131-8234-4540-a351-face75ca44c9.PNG",
+        "channel_name": "Zee Kannada HD"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143307",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143307_08d31641-346d-4a90-8092-c145b6cda801.PNG",
+        "channel_name": "Star Suvarna"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143274",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143274_f1fa49df-5244-49ad-a53b-b5ca53a0fbd8.png",
+        "channel_name": "Sun Udaya Comedy"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141145",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141145_338f9106-6601-43ff-bb85-5638adc954c5.PNG",
+        "channel_name": "Colors Super"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "144807",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144807_a910d8d7-18de-47e3-bfb0-39627a1b91f7.PNG",
+        "channel_name": "Siri Kannada"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "1583587",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1583587_7c7a1bbe-dc79-49ec-87fd-78a545ee6f74.png",
+        "channel_name": "DD Chandana"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141150",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141150_7bb9cfb5-9c97-463b-8dd7-5bf74b19e694.PNG",
+        "channel_name": "Colors Kannada Cinema"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143308",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143308_b91952c8-1674-487b-aa68-031e35c33f21.PNG",
+        "channel_name": "Star Suvarna Plus"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141106",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141106_bd666445-0134-41dc-bf52-10a5c81993fa.png",
+        "channel_name": "Zee Power"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143222",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src694/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Public_Movies.png",
+        "channel_name": "Public Movies"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143276",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd514/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Udaya_Music.png",
+        "channel_name": "Sun Udaya Music"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143223",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc225/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Public_Music.png",
+        "channel_name": "Public Music"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143272",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143272_03596f1c-84f1-4607-8b2c-7ef62149c48b.PNG",
+        "channel_name": "TV9 Kannada"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141085",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src665/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_First.png",
+        "channel_name": "News First"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141081",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141081_532e7f3a-c75c-479e-917e-68bf90ff08be.PNG",
+        "channel_name": "News18 Kannada"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143224",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc296/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Public_TV.png",
+        "channel_name": "Public TV"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141166",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141166_bafd885c-5f33-4ffa-8caf-9ccd6b31bd26.PNG",
+        "channel_name": "Asianet Suvarna News"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141141",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src669/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/R.Kannada.png",
+        "channel_name": "R.Kannada"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "149124",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149124_6628d325-ad25-4adb-85e9-f193ba8a697c.PNG",
+        "channel_name": "Power TV"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "144663",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144663_21264f1f-e540-4173-b9ac-64f850a310b8.PNG",
+        "channel_name": "TV5 Kannada"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141122",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc287/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Kannada_News.png",
+        "channel_name": "Zee Kannada News"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "1719921",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/FREEDOM TV KANNADA-293.png",
+        "channel_name": "Freedom Tv"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "1719934",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/AYUSH TV.png",
+        "channel_name": "Ayush Tv"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "1652874",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1652874_74b00501-8ab7-4cc0-a05d-d3e331b75bad.png",
+        "channel_name": "Sony Sports Ten 4 Kannada"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "414056",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDNational302.png",
+        "channel_name": "DD National"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141151",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141151_8ccb9b3f-02f7-4cc7-a526-a9dc45e7a65d.png",
+        "channel_name": "Colors HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143309",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/StarPlus306.png",
+        "channel_name": "Star Plus"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143271",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd533/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/SUN_Neo_HD.png",
+        "channel_name": "Sun Neo HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143294",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svchd10/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTVHD.png",
+        "channel_name": "Zee TV HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143243",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd517/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sony_HD.png",
+        "channel_name": "SET HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141146",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141146_103d6474-79c9-4800-bf02-8b6a970e7243.png",
+        "channel_name": "Colors Rishtey"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149130",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc307/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmol.png",
+        "channel_name": "Anmol TV"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143246",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src671/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyPAL.png",
+        "channel_name": "Sony PAL"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143216",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143216_00162c8e-02e5-49e2-b645-996a336b8536.png",
+        "channel_name": "Investigation Discovery HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143310",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143310_03ed5203-6feb-43b1-a108-a9792cef32e9.png",
+        "channel_name": "Star Bharath"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143311",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143311_123979de-69ae-462f-a074-0c7c3553b783.PNG",
+        "channel_name": "Star Utsav"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143230",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143230_113b56b3-7e7f-4333-ab6b-327d20209827.png",
+        "channel_name": "Sony SAB"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143213",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143213_c6afc551-4d46-4aaa-8faa-58c13ee058ff.png",
+        "channel_name": "&TV HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "144657",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144657_b8b49ae5-ea7c-4d1a-8ce4-5a5ffa441b41.PNG",
+        "channel_name": "EPIC Bharat"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1719953",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1719953_d0901f90-9713-4040-abf5-f80c78b4b29d.PNG",
+        "channel_name": "Shemaroo TV"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143296",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src673/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zoom.png",
+        "channel_name": "Zoom"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "144964",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144964_d4a43b27-ec69-4a76-9f73-daad8f9795a7.PNG",
+        "channel_name": "DD India"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1719923",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1719923_05e63568-463c-491e-ad9f-794cd5e2d3ee.PNG",
+        "channel_name": "DD Bharathi"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149059",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149059_83712375-0d03-4378-ab66-bfc945cf9174.PNG",
+        "channel_name": "EPIC Parivar"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141144",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141144_ebe6618b-1a2c-4ea3-b3d3-2913284fe0fc.PNG",
+        "channel_name": "Dangal"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141143",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141143_b6caaecb-c7e9-4f4a-ae29-13beaff24f69.png",
+        "channel_name": "Dangal 2"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143312",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143312_54967283-bf4d-44b3-8653-0e6542b37222.PNG",
+        "channel_name": "Star Gold"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149138",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149138_d7a24b5a-79c9-43ad-b320-4290522c750f.png",
+        "channel_name": "Sony Max 1"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143284",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd505/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinemaHD.png",
+        "channel_name": "Zee Cinema HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149127",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149127_f25d5f30-c308-4f2e-870b-b00af98fc839.png",
+        "channel_name": "Sony Max 2"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141152",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141152_b7391246-0d81-4762-95d6-7e6d1e9b2ace.PNG",
+        "channel_name": "Colors Cineplex HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143252",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc213/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyWAH.png",
+        "channel_name": "Sony Wah"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149131",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149131_ed8a2824-3b5e-4e27-9daa-d5f9bf08e458.png",
+        "channel_name": "Anmol Cinema"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "144662",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144662_78f99b2b-346e-48fe-b28a-58848b56d07a.png",
+        "channel_name": "&Pictures HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149125",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc309/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/BigMagic.png",
+        "channel_name": "Big Magic"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149068",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc249/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/B4U_Kadak.png",
+        "channel_name": "B4U Kadak"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141165",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141165_982d5292-d763-4752-8e9a-299b1e6a9503.PNG",
+        "channel_name": "B4U Movies"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149153",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149153_91669d34-5bec-4025-b4e5-873892be6944.png",
+        "channel_name": "Anmol Cinema 2"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141124",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141124_490f8b11-03d1-489c-b14b-d6d12a7670ea.PNG",
+        "channel_name": "Goldmines"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1719939",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Goldmine_Bollywood.png",
+        "channel_name": "Goldmines Bollywood"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "143232",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143232_3252d907-27d0-4ba8-b111-742cd6616f48.png",
+        "channel_name": "Sai TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141169",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141169_5cda8436-f2fd-4931-b32d-3f9a8b13c19d.png",
+        "channel_name": "Angel TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "144655",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144655_41a8e5cb-fb36-4c0d-9813-0ebad90e82b4.png",
+        "channel_name": "SVBC 2"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141091",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141091_5ba80589-c42e-4c3f-b806-a8c18663b350.png",
+        "channel_name": "Nambikkai TV"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141101",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141101_da3ac009-e8f0-469e-93ec-853da6b5dae9.png",
+        "channel_name": "Madha"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141175",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141175_6fa6ef85-c5e9-4025-b640-edce5ae0a136.png",
+        "channel_name": "Aaseervatham"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143262",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143262_884b468c-f7fa-41e0-afe5-76442046cf3e.png",
+        "channel_name": "SVBC"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "1719942",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/MAHAA BHAKTI.png",
+        "channel_name": "Mahaa Bhakti"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "149069",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149069_53806a0a-720f-4325-ac11-f31350eac318.png",
+        "channel_name": "Aradana TV"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141161",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141161_ebca04af-7a3a-4e98-8c49-15ad4856700a.png",
+        "channel_name": "Bhakthi TV"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "143255",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143255_aa904f84-4a9e-44e7-ab64-1d8296779c50.png",
+        "channel_name": "Subhavaartha"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "1719919",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/divyavani tv-telugu-out.png",
+        "channel_name": "Divyavani Tv"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141164",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141164_e978cbd4-bf3c-44f2-8e73-8aa894acf5d5.png",
+        "channel_name": "Goodness"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "143238",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143238_b356c7e7-e42a-45bd-9ec1-5e6304be15fc.png",
+        "channel_name": "Shalom TV"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "149041",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149041_e06e97fb-b79f-4e31-a53e-18926c8b69ff.png",
+        "channel_name": "Power Vision"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "143254",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143254_4171b436-4638-4107-93c6-23ba5f25cedb.png",
+        "channel_name": "Sri Sankara TV"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141116",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141116_8b016920-8e24-4516-b468-8c754c254f32.png",
+        "channel_name": "Jinvani"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "149061",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd540/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Jay_Jagannath.png",
+        "channel_name": "Jay Jagannath"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "143239",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Sidharth Utsav-491.png",
+        "channel_name": "Sidharth Utsav"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141174",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141174_990add04-647b-4413-b21f-8efd5333f6a0.png",
+        "channel_name": "Aastha TV"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143218",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143218_023be071-f64b-4348-bcd4-16814d45c8c8.png",
+        "channel_name": "Paras Gold"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143236",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src609/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sanskar.png",
+        "channel_name": "Sanskar"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149051",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149051_a6918fc0-0a78-45cf-8d1c-eacf27151dc7.png",
+        "channel_name": "Sadhna TV"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "144640",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src643/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Peace_of_Mind.png",
+        "channel_name": "Peace Of Mind"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "2178298",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Hindu Dharmam-LCN 497.png",
+        "channel_name": "Hindu Dharmam"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "141157",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src701/dth.mpd",
+        "channel_logo": "https://raw.githubusercontent.com/vijay-iptv/logos/refs/heads/main/Chutti_TV.png",
+        "channel_name": "Chutti TV"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "141102",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src702/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kushi_TV.png",
+        "channel_name": "Kushi TV"
+    },
+    {
+        "language": "Malayalam",
+        "channel_id": "141104",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src703/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kochu_TV.png",
+        "channel_name": "Kochu TV"
+    },
+    {
+        "language": "Kannada",
+        "channel_id": "141158",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src704/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Chintu_TV.png",
+        "channel_name": "Chintu TV"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141079",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Nick Jr-525.png",
+        "channel_name": "Nick Jr HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141139",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141139_47f896d2-a26a-4d35-828b-ef8f10e4c644.png",
+        "channel_name": "Discovery Kids"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141075",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141075_bf0071a7-8430-4c98-b7e2-2d59ba54bb32.png",
+        "channel_name": "ETV Bal Bharat"
+    },
+    {
+        "language": "English",
+        "channel_id": "144654",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144654_dcb8f4f5-ccea-4498-9c12-bf18d0c31e52.png",
+        "channel_name": "CBeebies"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143253",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143253_0eb1dc86-9e42-40a9-bff2-8bf51d51e0e4.png",
+        "channel_name": "Sony YAY"
+    },
+    {
+        "language": "Bengali",
+        "channel_id": "141053",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141053_aac694c1-ab86-4a68-a08b-a7b0d7a16cdb.png",
+        "channel_name": "Nickelodeon"
+    },
+    {
+        "language": "Bengali",
+        "channel_id": "143241",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143241_b7c5451e-083c-4aa3-9aea-60bbc7a1eb17.png",
+        "channel_name": "Sonic"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143219",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143219_e24d53e0-973c-4bc7-8dca-71fbfc339b67.png",
+        "channel_name": "Pogo"
+    },
+    {
+        "language": "English",
+        "channel_id": "141159",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141159_66605c70-0b1d-4a1b-b5e5-8c8e805a50a4.png",
+        "channel_name": "Cartoon Network HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "149137",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149137_b6212ca8-cb94-4ae7-87ca-fcdac4a45760.png",
+        "channel_name": "EPIC Kids"
+    },
+    {
+        "language": "English",
+        "channel_id": "143268",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143268_a2c090a0-0d82-4286-841f-b1bc2fda9079.png",
+        "channel_name": "Times Now"
+    },
+    {
+        "language": "English",
+        "channel_id": "141155",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141155_9cb214a9-1549-4e95-a57a-75c91d5ebb34.png",
+        "channel_name": "CNN NEWS18"
+    },
+    {
+        "language": "English",
+        "channel_id": "141090",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141090_7eae2224-94c7-4fd0-a762-7e2cdb0fadcf.png",
+        "channel_name": "NDTV"
+    },
+    {
+        "language": "English",
+        "channel_id": "141121",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141121_b7b17fd9-8c40-4044-ba4c-10af5df1b9e0.png",
+        "channel_name": "India Today"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143329",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143329_010f1db6-e780-4ef1-9966-64d2ef1c1bc3.png",
+        "channel_name": "News X"
+    },
+    {
+        "language": "English",
+        "channel_id": "149146",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149146_0e2bb012-b2ef-429a-823f-10d67754fab7.png",
+        "channel_name": "WION"
+    },
+    {
+        "language": "English",
+        "channel_id": "143227",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src715/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Republic_TV.png",
+        "channel_name": "Republic TV"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141094",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src716/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/MirrorNow.png",
+        "channel_name": "Mirror Now"
+    },
+    {
+        "language": "English",
+        "channel_id": "149142",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src696/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ET_Now.png",
+        "channel_name": "ET Now"
+    },
+    {
+        "language": "English",
+        "channel_id": "141156",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/CNBC TV18-572.png",
+        "channel_name": "CNBC TV18"
+    },
+    {
+        "language": "English",
+        "channel_id": "1728069",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1728069_b3710696-c98e-44e6-9d9e-97a10082fbca.png",
+        "channel_name": "NDTV Profit"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141089",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src719/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_India.png",
+        "channel_name": "NDTV India"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149139",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149139_03262da6-0ac2-4b3b-8d96-0139723b38dd.png",
+        "channel_name": "ABP News"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141177",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141177_ceffa0e7-7991-4ea9-8c0f-b5f1151ede23.png",
+        "channel_name": "Aajtak"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141082",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141082_69a5dba8-fdd0-4f11-a972-fb511a2c05f3.png",
+        "channel_name": "News18 India"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149148",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src733/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_News.png",
+        "channel_name": "Zee News"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143226",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143226_25fe1527-4439-4ae4-8917-0c0197cb5ba9.png",
+        "channel_name": "Republic Bharat"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143269",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src723/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Times_Now_Navbharat.png",
+        "channel_name": "Times Now Navbharat"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "144650",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc218/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Tez.png",
+        "channel_name": "Good News Today"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149128",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149128_a5819869-3fff-4fef-8455-cfcf8eb23eeb.png",
+        "channel_name": "TV9 Bharatvarsh"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149147",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc288/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_SANGAM.png",
+        "channel_name": "Zee Bharat"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149140",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149140_5e000bfd-7bf8-409e-8ca1-13751277cc7e.png",
+        "channel_name": "CNBC Awaaz"
+    },
+    {
+        "language": "English",
+        "channel_id": "1719949",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/NETWORK 10.png",
+        "channel_name": "Network 10"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "141120",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc220/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/India_TV.png",
+        "channel_name": "India TV"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149046",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149046_9f9a0f5f-654f-47fe-b228-55f21c594d51.png",
+        "channel_name": "STV Haryana News"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149145",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149145_26b8bce7-5b77-4bfc-8ffc-fc95f6741baf.png",
+        "channel_name": "News18 MP Chhattisgarh"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1707772",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/News18 biharJharkhand593.png",
+        "channel_name": "News18 Bihar Jharkhand"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "149072",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc243/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/PTC_News.png",
+        "channel_name": "PTC News"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149143",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src697/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ET_Now_Swadesh.png",
+        "channel_name": "ET Now Swadesh"
+    },
+    {
+        "language": "English",
+        "channel_id": "716145",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDNews598.png",
+        "channel_name": "DD News"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "149040",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc226/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/News_Nation.png",
+        "channel_name": "News Nation"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1720706",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/sansad tv Hd 1.png",
+        "channel_name": "Sansad TV 1 HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1720707",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/sansad tv-HD 2.png",
+        "channel_name": "Sansad TV 2 HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "141162",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/BBC World-575.png",
+        "channel_name": "BBC World"
+    },
+    {
+        "language": "English",
+        "channel_id": "2184165",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/CNN575.png",
+        "channel_name": "CNN"
+    },
+    {
+        "language": "English",
+        "channel_id": "598498",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/598498_bd34f935-77bc-4b92-b67f-0c612fff490b.png",
+        "channel_name": "France 24"
+    },
+    {
+        "language": "English",
+        "channel_id": "149149",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149149_d26ccb78-11ea-4238-b242-8ea948a3e16e.png",
+        "channel_name": "Russia Today"
+    },
+    {
+        "language": "English",
+        "channel_id": "712130",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/STAR SPORTS 1-500.png",
+        "channel_name": "Star Sports 1"
+    },
+    {
+        "language": "English",
+        "channel_id": "712131",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/712131_68beecbc-e543-47f8-8cfd-f4b044d99b0f.png",
+        "channel_name": "Star Sports 2"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "712132",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/StarSports1Hindi517.png",
+        "channel_name": "Star Sports Hindi 1"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1707778",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/SS2 HINDI.png",
+        "channel_name": "Star Sports 2 - Hindi SD"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "1707779",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/SS2 TAMIL.png",
+        "channel_name": "Star Sports 2 - Tamil"
+    },
+    {
+        "language": "Telugu",
+        "channel_id": "1707776",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1707776_dfb2d5aa-5b7e-4959-a809-b82d36deabe8.png",
+        "channel_name": "Star Sports - Telugu"
+    },
+    {
+        "language": "English",
+        "channel_id": "1720705",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDSports506.png",
+        "channel_name": "DD SPORTS"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "143263",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143263_49d68c9b-fa9a-4be6-ab6d-fe9835048834.png",
+        "channel_name": "Sony Sports Ten 3 Hindi"
+    },
+    {
+        "language": "English",
+        "channel_id": "143248",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143248_1baabdea-bf92-445d-a4f7-14a9e8aac6e6.png",
+        "channel_name": "Sony Sports Ten 5 HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "143249",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143249_d3d7b97b-fb73-4d9d-9c26-03bbc5b61a25.png",
+        "channel_name": "Sony Sports Ten 1 HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "143250",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143250_61b55ab7-3d98-4430-ad44-40e3b6cd92b6.png",
+        "channel_name": "Sony Sports Ten 2 HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "712133",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/712133_194ecf0c-052a-4051-96b7-bf441180e79b.png",
+        "channel_name": "Star Sports Select 1 HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "144727",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd515/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Dsports_HD.png",
+        "channel_name": "Eurosport HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "144982",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144982_0f9777b3-3f48-4035-8685-0de6ffe8b672.png",
+        "channel_name": "Unite8 Sports 2 HD"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1707777",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/SS2 HINDI HD.png",
+        "channel_name": "Star Sports 2 - Hindi HD"
+    },
+    {
+        "language": "English",
+        "channel_id": "143327",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143327_a984fa68-ec0e-4c15-88c6-2dd570bd5e20.png",
+        "channel_name": "Unite8 Sports 1 HD"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "143256",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143256_8ec2a861-d2dd-4e20-9e86-3098f396bc09.png",
+        "channel_name": "Sun Bangla HD"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "143315",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/StarJalsha621.png",
+        "channel_name": "Star Jalsha"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141153",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141153_dd172afc-25d3-49f8-b85f-a05b9b532b98.png",
+        "channel_name": "Colors Bangla HD"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "143283",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svchd12/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaHD.png",
+        "channel_name": "Zee Bangla HD"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141103",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src637/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kolkata_TV.png",
+        "channel_name": "Kolkata TV"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141176",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src727/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Aakaash_bangla.png",
+        "channel_name": "Aakash Aath"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "1719940",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDBangla627.png",
+        "channel_name": "DD BANGLA"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141076",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141076_af6e1e13-3804-4def-8adb-7461ba959a0f.png",
+        "channel_name": "R Plus Gold"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "143242",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src729/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyAATH.png",
+        "channel_name": "Sony Aath"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "143235",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143235_16cfe06c-41f7-44bb-b6af-1f577a992977.png",
+        "channel_name": "Sangeet Bangla"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141136",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141136_957e670a-9cb5-441d-9f73-f9410c87adc6.png",
+        "channel_name": "Enterr10 Bangla"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "1719922",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDtripura632.png",
+        "channel_name": "DD Tripura"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "143316",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143316_aa5c229a-75f8-4ac7-b135-e1c4adaeca5c.png",
+        "channel_name": "Star Jalsha Movies"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "143282",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src660/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBanglaSonar.png",
+        "channel_name": "Zee Bangla Sonar"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141105",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141105_c00f9c7f-5575-4c83-b84a-9262df3f8718.png",
+        "channel_name": "Khushboo TV"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141154",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141154_70e41a98-9a47-4ef9-8862-1dbda9ab58b4.png",
+        "channel_name": "Colors Bangla Cinema"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "1728070",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/1728070_05cf121f-5a05-45df-94c1-a7f30b19578e.png",
+        "channel_name": "Rongeen Tv"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141142",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141142_be784e4a-13c5-4448-a2a3-9de661d98918.png",
+        "channel_name": "Dhoom Music"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "144642",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src607/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ABP_Ananda.png",
+        "channel_name": "ABP Ananda"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141083",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141083_e54549b6-095f-4116-8d09-28aa927159ce.png",
+        "channel_name": "News18 Bangla"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141073",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc275/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/24_Ghanta_TV.png",
+        "channel_name": "Zee 24 Ghanta"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "144652",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc221/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Calcutta_News.png",
+        "channel_name": "Calcutta News"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "143228",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143228_bb48c64e-372b-4aec-8f71-71c555d16c55.png",
+        "channel_name": "Republic TV Bangla"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "141054",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc235/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/TV9_Bangla.png",
+        "channel_name": "TV9 Bangla"
+    },
+    {
+        "language": "Bangla",
+        "channel_id": "144653",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src648/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/CTVN_AKD_Plus.png",
+        "channel_name": "CTVN AKD Plus"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "143290",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src658/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeSarthak.png",
+        "channel_name": "Zee Sarthak"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "143265",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143265_8c608d87-59e6-4f0e-9107-4496113fb673.png",
+        "channel_name": "Tarang"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "141077",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141077_55360d16-639e-4eb0-9296-46e2126ddf9c.png",
+        "channel_name": "O TV"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "1719943",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDOdia655.png",
+        "channel_name": "DD ODIA"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "143240",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143240_44a3bbc8-4dc8-4c74-a50e-235a31f68ccb.png",
+        "channel_name": "Sidharth TV"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "149060",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149060_4cb34f8a-f760-4400-9b25-55464f5c300e.png",
+        "channel_name": "Sidharth Gold"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "141172",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc214/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Alankar_TV.png",
+        "channel_name": "Alankar"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "143266",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src672/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Tarang_Music.png",
+        "channel_name": "Tarang Music"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "143220",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143220_674e9445-260d-4bdb-bae3-7825893bab82.png",
+        "channel_name": "Prameya News7"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "144656",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144656_3b914f95-feee-41f4-994d-f0537f0f8425.png",
+        "channel_name": "News18 Odia"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "141107",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141107_325b9ab0-90ee-41a2-94a4-a13932f12069.png",
+        "channel_name": "Kanak News"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "149133",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src664/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_Kalinga.png",
+        "channel_name": "Zee Delhi NCR Haryana"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "149063",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149063_0cf93386-d4ea-4061-8f8b-b6984f4a59a8.png",
+        "channel_name": "Nandi Ghosh"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "141108",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc256/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Kalinga_TV.png",
+        "channel_name": "Kalinga TV"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "143221",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src632/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Prarthana_Life.png",
+        "channel_name": "Prarthana Life"
+    },
+    {
+        "language": "Odia",
+        "channel_id": "712129",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDChhattisgarh739.png",
+        "channel_name": "DD Chattisgarh"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "143257",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143257_f06cbb22-594d-4e6c-bfa5-02fa0c814f50.png",
+        "channel_name": "Sun Marathi HD"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "141148",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/141148_65d1d0f2-83ff-4f8e-a2d1-0f567693f9aa.png",
+        "channel_name": "Colors Marathi HD"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "143318",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/StarPravah672.png",
+        "channel_name": "Star Pravah"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "143288",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/hd501/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeMarathiHD.png",
+        "channel_name": "Zee Marathi HD"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "143244",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/SonyMarathi674.png",
+        "channel_name": "Sony Marathi"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "143295",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src688/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeYuva.png",
+        "channel_name": "Zee Yuva"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "144943",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDShayadri676.png",
+        "channel_name": "DD Shayadri"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "149065",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149065_11122b3a-d90c-4555-8103-c964b0ba19c2.png",
+        "channel_name": "Saam"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "1719937",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Fakt Marathi.png",
+        "channel_name": "Fakt Marathi"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "143291",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/143291_88d3881d-aa64-4f58-9766-820420375297.png",
+        "channel_name": "Zee Talkies"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "149056",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc283/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/9xjhakaas.png",
+        "channel_name": "9X Jhakaas"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "143234",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src615/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sangeet_Marathi.png",
+        "channel_name": "Sangeet Marathi"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "144648",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc215/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/ABP_Majha.png",
+        "channel_name": "ABP Majha"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "149135",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149135_3ded29c8-846b-42c5-97e1-15de404f0c1e.png",
+        "channel_name": "TV9 Marathi"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "149134",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149134_86f9a1e3-5e5c-40d4-983e-64e24a072aac.png",
+        "channel_name": "News18 Lokmat"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "149136",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc274/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Zee_24_Taas.png",
+        "channel_name": "Zee 24 Taas"
+    },
+    {
+        "language": "Marathi",
+        "channel_id": "149144",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src700/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Jai_Maharashtra.png",
+        "channel_name": "Jai Maharashtra"
+    },
+    {
+        "language": "Assamese",
+        "channel_id": "144968",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144968_57290722-0755-4c9b-a184-81174a617ea7.png",
+        "channel_name": "Rengoni"
+    },
+    {
+        "language": "Assamese",
+        "channel_id": "144975",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src606/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Jonack.png",
+        "channel_name": "Jonack"
+    },
+    {
+        "language": "Assamese",
+        "channel_id": "144969",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src722/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Rang.png",
+        "channel_name": "Rang"
+    },
+    {
+        "language": "Assamese",
+        "channel_id": "144970",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src623/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Pratidin_News.png",
+        "channel_name": "Pratidin Time"
+    },
+    {
+        "language": "Bhojpuri",
+        "channel_id": "149047",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149047_1dc9e2df-2499-47a6-a60a-4e7d235f415c.png",
+        "channel_name": "Bhojpuri Cinema"
+    },
+    {
+        "language": "Bhojpuri",
+        "channel_id": "149043",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149043_4cf21792-d2b3-4edd-b02b-e667421603ef.png",
+        "channel_name": "B4U Bhojpuri"
+    },
+    {
+        "language": "Bhojpuri",
+        "channel_id": "149048",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc293/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Filamchi_Bhojpuri.png",
+        "channel_name": "EPIC Bhojpuri"
+    },
+    {
+        "language": "Bhojpuri",
+        "channel_id": "149050",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc291/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Sangeet_Bhojpuri.png",
+        "channel_name": "Sangeet Bhojpuri"
+    },
+    {
+        "language": "Gujarati",
+        "channel_id": "1719941",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DD Girnar-720.png",
+        "channel_name": "DD GIRNAR"
+    },
+    {
+        "language": "Gujarati",
+        "channel_id": "149150",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149150_d75116f3-0614-4ca8-8cfc-a47f5d60145e.png",
+        "channel_name": "Colors Gujarati"
+    },
+    {
+        "language": "Gujarati",
+        "channel_id": "149067",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149067_e01643e0-65eb-4cfa-b480-0fefa3bda51f.png",
+        "channel_name": "Colors Gujarati Cinema"
+    },
+    {
+        "language": "Gujarati",
+        "channel_id": "144649",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144649_511d270d-c551-4bdb-9662-db623c2e58d5.png",
+        "channel_name": "ABP Asmita"
+    },
+    {
+        "language": "Gujarati",
+        "channel_id": "149152",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149152_feeffc6a-f20e-4c96-b940-0b6344bd0bb6.png",
+        "channel_name": "TV9 Gujarati"
+    },
+    {
+        "language": "Gujarati",
+        "channel_id": "144643",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144643_88ab2a2c-1735-4269-b69d-bf88ef1e2cde.png",
+        "channel_name": "VTV News"
+    },
+    {
+        "language": "English",
+        "channel_id": "1707775",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/CNBC Bajar-727.png",
+        "channel_name": "CNBC Bajar"
+    },
+    {
+        "language": "Gujarati",
+        "channel_id": "1707773",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/NEWS 18 GUJARATHI.png",
+        "channel_name": "News18 Gujarati"
+    },
+    {
+        "language": "Bhojpuri",
+        "channel_id": "1526024",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDBihar729.png",
+        "channel_name": "DD Bihar"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "144963",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDRajasthan730.png",
+        "channel_name": "DD Rajasthan"
+    },
+    {
+        "language": "Urdu",
+        "channel_id": "144948",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDurdu731.png",
+        "channel_name": "DD Urdu"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1719954",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDUP732.png",
+        "channel_name": "DD UP"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1719952",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DD MP-OUT.png",
+        "channel_name": "DD MP"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "1719950",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDkashir734.png",
+        "channel_name": "DD KASHIR"
+    },
+    {
+        "language": "Assamese",
+        "channel_id": "1719948",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDAssam735.png",
+        "channel_name": "DD ASSAM"
+    },
+    {
+        "language": "Tamil",
+        "channel_id": "144778",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDNagaland738.png",
+        "channel_name": "DD Nagaland"
+    },
+    {
+        "language": "Hindi",
+        "channel_id": "144967",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144967_c398a250-aa1b-4078-bf88-3d234d046c55.png",
+        "channel_name": "Shraddha MH ONE"
+    },
+    {
+        "language": "Nepali",
+        "channel_id": "149062",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149062_9954dd0d-7048-4048-a336-0691b3f6c5ef.png",
+        "channel_name": "Nepal 1"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "149070",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc245/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/PTC_Punjabi.png",
+        "channel_name": "PTC Punjabi"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "1719935",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/DDPunjabi752.png",
+        "channel_name": "DD PUNJABI"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "144942",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/src651/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Chardikla_Time_TV.png",
+        "channel_name": "Chardikla Time TV"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "1719955",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/Zee Punjabi Gradient.png",
+        "channel_name": "Zee Punjabi"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "149058",
+        "channel_url": "https://sundirectgo-live.pc.cdn.bitgravity.com/svc272/dth.mpd",
+        "channel_logo": "https://jiotv.catchup.cdn.jio.com/dare_images/images/Pitaara.png",
+        "channel_name": "Pitaara"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "149074",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149074_d3408514-9207-4a39-b01a-60c008e1df80.png",
+        "channel_name": "PTC Gold"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "144971",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144971_cfcf8788-d848-47e5-9765-d1b6b3a0a615.png",
+        "channel_name": "MH 1"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "149071",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/149071_b97886b6-c26c-4687-b62d-ae202cc000ed.png",
+        "channel_name": "PTC Chakde"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "144991",
+        "channel_url": "",
+        "channel_logo": "https://metaimg.sundirectgo.in/epgChannels/144991_a03b0665-6001-4d51-8fc9-5cfbc601ec83.png",
+        "channel_name": "9X Tashan"
+    },
+    {
+        "language": "Punjabi",
+        "channel_id": "144639",
+        "channel_url": "",
+        "channel_logo": "https://sun-direct-max.s3.ap-south-1.amazonaws.com/Logo/ZEE PUNJABI HR MH-OUT.png",
+        "channel_name": "Zee Punjabi HR HM"
+    }
 ]
